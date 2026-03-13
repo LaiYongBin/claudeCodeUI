@@ -1,0 +1,97 @@
+/* ========================================
+   布局风格 CSS
+   data-layout 属性挂载在 .app-layout 上
+   ======================================== */
+
+/* ----------------------------------------
+   紧凑型布局 — 更小间距、高密度信息
+   ---------------------------------------- */
+
+/* 侧边栏变窄 */
+[data-layout="compact"] .app-sidebar {
+  width: 200px;
+  min-width: 200px;
+}
+
+/* 顶栏变矮 */
+[data-layout="compact"] .app-topbar {
+  height: 40px;
+  padding: 0 10px;
+}
+
+/* 侧边栏头部 */
+[data-layout="compact"] .sidebar-header {
+  padding: 6px 10px;
+  min-height: 44px;
+}
+
+/* 侧边栏导航链接 */
+[data-layout="compact"] .sidebar-nav {
+  padding: 4px 6px;
+  gap: 1px;
+}
+
+[data-layout="compact"] .sidebar-nav-link {
+  padding: 6px 8px;
+  font-size: 12px;
+  gap: 6px;
+}
+
+/* 消息列表更紧凑 */
+[data-layout="compact"] .message-list {
+  padding: 0.5rem 0.75rem;
+  gap: 0.125rem;
+}
+
+/* 气泡内容更小 */
+[data-layout="compact"] .message-bubble__content {
+  padding: 0.4rem 0.625rem;
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
+
+/* 消息输入区域 */
+[data-layout="compact"] .message-input {
+  padding: 0.5rem 0.75rem;
+}
+
+/* 整体字体缩小 */
+[data-layout="compact"] .app-layout,
+[data-layout="compact"] {
+  font-size: 13px;
+}
+
+/* ----------------------------------------
+   专注模式 — 无侧边栏/顶栏，对话内容居中
+   ---------------------------------------- */
+
+/* 隐藏侧边栏 */
+[data-layout="zen"] .app-sidebar {
+  display: none;
+}
+
+/* 隐藏顶栏 */
+[data-layout="zen"] .app-topbar {
+  display: none;
+}
+
+/* 消息列表居中，内容最大 720px */
+[data-layout="zen"] .message-list {
+  padding: 2rem max(2rem, calc((100% - 720px) / 2));
+  gap: 0.75rem;
+}
+
+/* 消息气泡可以稍宽 */
+[data-layout="zen"] .message-bubble {
+  max-width: 85%;
+}
+
+/* 输入区域居中对齐 */
+[data-layout="zen"] .message-input {
+  padding: 1.25rem max(1.5rem, calc((100% - 760px) / 2));
+}
+
+/* 聊天头部也居中 */
+[data-layout="zen"] .chat-view__header {
+  padding: 0.875rem max(1rem, calc((100% - 760px) / 2));
+}

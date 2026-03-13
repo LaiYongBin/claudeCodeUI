@@ -1,0 +1,7 @@
+export { default as ChatView } from './ChatView.vue'
+export { default as SettingsView } from './SettingsView.vue'
+export { default as ClaudeMdEditorView } from './ClaudeMdEditorView.vue'
+export { default as FileEditorView } from './FileEditorView.vue'
+export { default as McpSettingsView } from './McpSettingsView.vue'
+export { default as PluginSettingsView } from './PluginSettingsView.vue'
+export { default as WhitelistSettingsView } from './WhitelistSettingsView.vue'

@@ -1,0 +1,11 @@
+{
+  "name": "claude-code-ui-desktop",
+  "outputfilename": "claude-code-ui",
+  "frontend:install": "/usr/local/bin/pnpm install --frozen-lockfile --prefer-offline",
+  "frontend:build": "/usr/local/bin/pnpm build",
+  "frontend:dev": "/usr/local/bin/pnpm dev",
+  "frontend:devBrowser": "/usr/local/bin/pnpm dev",
+  "author": {
+    "name": "Personal Developer"
+  }
+}

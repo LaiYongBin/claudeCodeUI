@@ -1,0 +1,89 @@
+name: Build Desktop & Release
+
+on:
+  push:
+    tags:
+      - 'v*'
+
+permissions:
+  contents: write
+
+jobs:
+  build-desktop:
+    name: Build Desktop (${{ matrix.os }})
+    runs-on: ${{ matrix.os }}
+    strategy:
+      matrix:
+        include:
+          - os: macos-latest
+            platform: darwin
+            artifact: claude-code-ui.app.zip
+          - os: windows-latest
+            platform: windows
+            artifact: claude-code-ui-windows-amd64.exe
+          - os: ubuntu-latest
+            platform: linux
+            artifact: claude-code-ui-linux-amd64
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Setup Go
+        uses: actions/setup-go@v5
+        with:
+          go-version: '1.21'
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Setup pnpm
+        uses: pnpm/action-setup@v3
+        with:
+          version: 9
+
+      - name: Install Wails
+        run: go install github.com/wailsapp/wails/v2/cmd/wails@latest
+
+      - name: Install frontend dependencies
+        working-directory: packages/desktop/frontend
+        run: pnpm install --frozen-lockfile
+
+      - name: Build shared package
+        run: pnpm install && pnpm --filter @claude-code-ui/shared build
+
+      - name: Build desktop app
+        working-directory: packages/desktop
+        run: wails build -clean -platform ${{ matrix.platform }}
+
+      - name: Package macOS app
+        if: matrix.os == 'macos-latest'
+        working-directory: packages/desktop/build/bin
+        run: zip -r ${{ matrix.artifact }} claude-code-ui.app
+
+      - name: Upload release artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: desktop-${{ matrix.platform }}
+          path: packages/desktop/build/bin/${{ matrix.artifact }}
+
+  release:
+    name: Create Release
+    runs-on: ubuntu-latest
+    needs: [build-desktop]
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Download all artifacts
+        uses: actions/download-artifact@v4
+        with:
+          path: release-artifacts
+
+      - name: Create Release
+        uses: softprops/action-gh-release@v2
+        with:
+          files: release-artifacts/**/*
+          generate_release_notes: true
+          draft: false
+          prerelease: ${{ contains(github.ref, '-beta') || contains(github.ref, '-alpha') }}

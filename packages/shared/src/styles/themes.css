@@ -1,0 +1,263 @@
+/* ========================================
+   主题 CSS 变量体系
+   ======================================== */
+
+/* 默认暗黑 Pro 主题 */
+:root[data-theme="dark-pro"] {
+  /* 背景层级 */
+  --color-bg: #0d0f14;
+  --color-bg-secondary: #121418;
+  --color-bg-tertiary: #1a1d24;
+  --color-surface: #1e2128;
+  --color-border: #2d3139;
+
+  /* 文字层级 */
+  --color-text: #e6eaf0;
+  --color-text-primary: #e6eaf0;
+  --color-text-secondary: #9199a6;
+  --color-text-muted: #5c6370;
+
+  /* 主题色 */
+  --color-primary: #7c6af7;
+  --color-primary-hover: #9585f9;
+  --color-accent: #61b8ff;
+
+  /* 表面色（含悬停/高亮层） */
+  --color-surface-elevated: rgba(255, 255, 255, 0.06);
+
+  /* 语义色 */
+  --color-success: #4ec994;
+  --color-warning: #f0c060;
+  --color-error: #f07070;
+  --color-info: #61b8ff;
+
+  /* 代码块 */
+  --color-code-bg: #161a22;
+
+  /* 字体 */
+  --font-family-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-family-mono: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'Source Code Pro', Consolas, monospace;
+  --font-size-base: 14px;
+
+  /* 圆角 */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+
+  /* 阴影 */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.6);
+
+  /* 过渡 */
+  --transition-fast: 100ms ease;
+  --transition-normal: 200ms ease;
+}
+
+/* 浅色主题 */
+:root[data-theme="light-clean"] {
+  /* 背景层级 */
+  --color-bg: #ffffff;
+  --color-bg-secondary: #f5f6f8;
+  --color-bg-tertiary: #edf0f4;
+  --color-surface: #ffffff;
+  --color-border: #dde1e7;
+
+  /* 文字层级 */
+  --color-text: #1a1d24;
+  --color-text-primary: #1a1d24;
+  --color-text-secondary: #5c6370;
+  --color-text-muted: #9199a6;
+
+  /* 主题色 */
+  --color-primary: #5b4cf0;
+  --color-primary-hover: #4a3de0;
+  --color-accent: #0088ee;
+
+  /* 表面色（含悬停/高亮层） */
+  --color-surface-elevated: rgba(0, 0, 0, 0.06);
+
+  /* 语义色 */
+  --color-success: #1a9e5f;
+  --color-warning: #c07800;
+  --color-error: #d03030;
+  --color-info: #0088ee;
+
+  /* 代码块 */
+  --color-code-bg: #f0f2f5;
+
+  /* 字体 */
+  --font-family-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-family-mono: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'Source Code Pro', Consolas, monospace;
+  --font-size-base: 14px;
+
+  /* 圆角 */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+
+  /* 阴影 */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.08);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.12);
+  --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.16);
+
+  /* 过渡 */
+  --transition-fast: 100ms ease;
+  --transition-normal: 200ms ease;
+}
+
+/* Nord 主题 */
+:root[data-theme="nord"] {
+  /* 背景层级 */
+  --color-bg: #2e3440;
+  --color-bg-secondary: #3b4252;
+  --color-bg-tertiary: #434c5e;
+  --color-surface: #3b4252;
+  --color-border: #4c566a;
+
+  /* 文字层级 */
+  --color-text: #eceff4;
+  --color-text-primary: #eceff4;
+  --color-text-secondary: #d8dee9;
+  --color-text-muted: #81a1c1;
+
+  /* 主题色 */
+  --color-primary: #88c0d0;
+  --color-primary-hover: #81b8cb;
+  --color-accent: #5e81ac;
+
+  /* 表面色（含悬停/高亮层） */
+  --color-surface-elevated: rgba(255, 255, 255, 0.07);
+
+  /* 语义色 */
+  --color-success: #a3be8c;
+  --color-warning: #ebcb8b;
+  --color-error: #bf616a;
+  --color-info: #88c0d0;
+
+  /* 代码块 */
+  --color-code-bg: #272c36;
+
+  /* 字体 */
+  --font-family-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-family-mono: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'Source Code Pro', Consolas, monospace;
+  --font-size-base: 14px;
+
+  /* 圆角 */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+
+  /* 阴影 */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.3);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.4);
+  --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.5);
+
+  /* 过渡 */
+  --transition-fast: 100ms ease;
+  --transition-normal: 200ms ease;
+}
+
+/* Solarized Dark 主题 */
+:root[data-theme="solarized-dark"] {
+  /* 背景层级 */
+  --color-bg: #002b36;
+  --color-bg-secondary: #073642;
+  --color-bg-tertiary: #0d4050;
+  --color-surface: #073642;
+  --color-border: #114d5e;
+
+  /* 文字层级 */
+  --color-text: #eee8d5;
+  --color-text-primary: #eee8d5;
+  --color-text-secondary: #93a1a1;
+  --color-text-muted: #657b83;
+
+  /* 主题色 */
+  --color-primary: #268bd2;
+  --color-primary-hover: #2e99e8;
+  --color-accent: #2aa198;
+
+  /* 表面色（含悬停/高亮层） */
+  --color-surface-elevated: rgba(255, 255, 255, 0.06);
+
+  /* 语义色 */
+  --color-success: #859900;
+  --color-warning: #b58900;
+  --color-error: #dc322f;
+  --color-info: #268bd2;
+
+  /* 代码块 */
+  --color-code-bg: #001e27;
+
+  /* 字体 */
+  --font-family-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-family-mono: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'Source Code Pro', Consolas, monospace;
+  --font-size-base: 14px;
+
+  /* 圆角 */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+
+  /* 阴影 */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.6);
+
+  /* 过渡 */
+  --transition-fast: 100ms ease;
+  --transition-normal: 200ms ease;
+}
+
+/* Catppuccin Mocha 主题 */
+:root[data-theme="catppuccin"] {
+  /* 背景层级 */
+  --color-bg: #1e1e2e;
+  --color-bg-secondary: #181825;
+  --color-bg-tertiary: #11111b;
+  --color-surface: #313244;
+  --color-border: #45475a;
+
+  /* 文字层级 */
+  --color-text: #cdd6f4;
+  --color-text-primary: #cdd6f4;
+  --color-text-secondary: #bac2de;
+  --color-text-muted: #6c7086;
+
+  /* 主题色 */
+  --color-primary: #cba6f7;
+  --color-primary-hover: #d4b3ff;
+  --color-accent: #89b4fa;
+
+  /* 表面色（含悬停/高亮层） */
+  --color-surface-elevated: rgba(255, 255, 255, 0.05);
+
+  /* 语义色 */
+  --color-success: #a6e3a1;
+  --color-warning: #f9e2af;
+  --color-error: #f38ba8;
+  --color-info: #89b4fa;
+
+  /* 代码块 */
+  --color-code-bg: #181825;
+
+  /* 字体 */
+  --font-family-sans: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --font-family-mono: 'JetBrains Mono', 'Fira Code', 'Cascadia Code', 'Source Code Pro', Consolas, monospace;
+  --font-size-base: 14px;
+
+  /* 圆角 */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+
+  /* 阴影 */
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 4px 12px rgba(0, 0, 0, 0.5);
+  --shadow-lg: 0 8px 32px rgba(0, 0, 0, 0.6);
+
+  /* 过渡 */
+  --transition-fast: 100ms ease;
+  --transition-normal: 200ms ease;
+}

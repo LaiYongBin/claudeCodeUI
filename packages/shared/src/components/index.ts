@@ -1,0 +1,26 @@
+export { default as LoginPage } from './auth/LoginPage.vue'
+export { default as SessionList } from './session/SessionList.vue'
+export { default as SessionItem } from './session/SessionItem.vue'
+export { default as ThemeSwitcher } from './ThemeSwitcher.vue'
+export { default as MessageBubble } from './chat/MessageBubble.vue'
+export { default as MessageList } from './chat/MessageList.vue'
+export { default as MessageInput } from './chat/MessageInput.vue'
+export { default as CommandConfirmDialog } from './chat/CommandConfirmDialog.vue'
+export { default as AttachmentPreview } from './chat/AttachmentPreview.vue'
+export { default as LinkBlock } from './chat/LinkBlock.vue'
+export { default as McpServerItem } from './mcp/McpServerItem.vue'
+export { default as McpServerForm } from './mcp/McpServerForm.vue'
+export { default as CommandPalette } from './command/CommandPalette.vue'
+export { default as ProjectInfo } from './common/ProjectInfo.vue'
+export { default as ErrorBoundary } from './common/ErrorBoundary.vue'
+// Layout
+export { default as AppLayout } from './layout/AppLayout.vue'
+// Navigation
+export { default as GlobalSearch } from './navigation/GlobalSearch.vue'
+export { default as RecentProjects } from './navigation/RecentProjects.vue'
+// File
+export { default as FileTree } from './file/FileTree.vue'
+export { default as FileTreeNodeItem } from './file/FileTreeNodeItem.vue'
+// Update
+export { default as UpdateBanner } from './update/UpdateBanner.vue'
+export { default as ChangelogDialog } from './update/ChangelogDialog.vue'

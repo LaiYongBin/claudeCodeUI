@@ -1,0 +1,28 @@
+@import './themes.css';
+@import './layouts.css';
+@import './markdown.css';
+@import './components.css';
+@import './layout.css';
+
+/* CSS 变量：深色主题默认值 */
+:root {
+  --color-bg: #0f0f17;
+  --color-surface: #16161e;
+  --color-surface-elevated: rgba(255, 255, 255, 0.05);
+  --color-border: rgba(255, 255, 255, 0.08);
+  --color-primary: #6366f1;
+  --color-primary-hover: #4f46e5;
+  --color-danger: #f87171;
+  --color-danger-bg: rgba(248, 113, 113, 0.08);
+  --color-text-primary: #f4f4f5;
+  --color-text-secondary: #a1a1aa;
+  --color-text-muted: #71717a;
+  --color-code-bg: #1a1a2e;
+  --color-code-header: rgba(255, 255, 255, 0.04);
+  --color-code-inline: #e879f9;
+  --color-code-inline-bg: rgba(255, 255, 255, 0.08);
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+}
